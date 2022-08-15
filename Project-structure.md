@@ -1,6 +1,6 @@
 ## 1 Stack and tools
 
-javascript, reactjs, nodejs, typescript, html, css, docker, 
+javascript, reactjs, nodejs, typescript, html, css, docker
 
 ##  2 Proposed Folder structure
 
@@ -16,7 +16,7 @@ javascript, reactjs, nodejs, typescript, html, css, docker,
 https://www.figma.com/file/NX3bZ6JKTDPfSHgPe5wvdg/FREE---Online-Courses-Dashboard-by-Bogus%C5%82aw-Podhalicz-(Copy)
 
 ## 4 Commit naming convention
-Al commit should be prefixed with the issue number
+Al commits should be prefixed with the issue number
 RSL-1111: My commit message
 
 ## 5 SDLC Software development lyfecycle
