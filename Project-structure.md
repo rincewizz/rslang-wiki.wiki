@@ -24,7 +24,7 @@ https://www.figma.com/file/NX3bZ6JKTDPfSHgPe5wvdg/FREE---Online-Courses-Dashboar
 ### We follow gitlab flow
 https://docs.gitlab.com/ee/topics/gitlab_flow.html
 
-Branch naming convention:
+### Branch naming convention:
 * feature 
 * bug
 * hotfix
