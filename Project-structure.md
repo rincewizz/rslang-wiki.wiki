@@ -30,6 +30,8 @@ https://docs.gitlab.com/ee/topics/gitlab_flow.html
 * hotfix
 * release (optional)
 
+sample: `feature/RSL-1111-add-auth-page`
+
 ### Commit naming convention
 Al commits should be prefixed with the issue number
 `RSL-1111: My commit message`
