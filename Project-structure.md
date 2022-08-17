@@ -19,22 +19,6 @@ javascript, reactjs, nodejs, typescript, html, css, docker
 ## 4 UI template style
 https://www.figma.com/file/NX3bZ6JKTDPfSHgPe5wvdg/FREE---Online-Courses-Dashboard-by-Bogus%C5%82aw-Podhalicz-(Copy)
 
-## 5 SDLC Software development lyfecycle
-
-### We follow gitlab flow
-https://docs.gitlab.com/ee/topics/gitlab_flow.html
-
-### Branch naming convention:
-* feature 
-* bug
-* hotfix
-* release (optional)
-
-No other names allowed, sample: `feature/RSL-1111-add-auth-page`
-
-### Commit naming convention
-Al commits should be prefixed with the issue number
-`RSL-1111: My commit message`
 
 
 
