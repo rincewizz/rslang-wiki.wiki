@@ -11,11 +11,11 @@ https://github.com/rincewizz/react-rslang-api
 ## Запустить docker с mongo
 В репозитории с api заходим в папку docker-config.
 
-В консоли запускаем `docker compose up`.
+В консоли запускаем `docker-compose up`.
 
 (при первом запуске будут скачиваться образы, поэтому может занять какое-то время)
 
-Для остановки докера нажимаем ctrl+c, а затем `docker compose down`
+Для остановки докера нажимаем ctrl+c, а затем `docker-compose down`
 
 ## Запускаем сервер API
 По инструкции создаем файл .env в корне приложения
