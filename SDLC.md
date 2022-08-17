@@ -1,12 +1,18 @@
-#SDLC Software development lyfecycle
+#SDLC Software development lifecycle
 
-### gitlab flow
+### Tickets 
+
+_Stories_, also known as “User stories” are the requirements written from the end-user perspective and  start with a sentence that describes what we would like to do as the end user of the product.
+
+_Tasks_ define all the related work that has to be done to complete the Story.
+
+### Gitlab flow
 https://docs.gitlab.com/ee/topics/gitlab_flow.html
 
 ### Branch naming convention:
 * feature 
 * bug
-* hotfix
+* hotfix (optional)
 * release (optional)
 
 No other names allowed, sample: `feature/RSL-1111-add-auth-page`
