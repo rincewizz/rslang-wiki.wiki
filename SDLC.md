@@ -30,9 +30,9 @@ Al commits should be prefixed with the issue number
 * For each feature/bug in the sprint, a Developer creates branch from develop branch
 * Developer works on feature
 * Developer completes a feature
-* Developer creates MR for feature branch against develop branch. MR should be configured to do a squash commit. MR should leave the source branch so it can be merged later into the release branch, in addition to develop.
-* MR is approved at least by 2 team members get merged into develop branch by developer
-* Develop deploy develop branch for testing
+* Developer creates PR for feature branch against develop branch. PR should be configured to do a squash commit. PR should leave the source branch so it can be merged later into the release branch, in addition to develop.
+* PR must be approved at least by 2 team members and get merged into develop branch by developer
+* Developer deploy develop branch for testing
 * QAs perform testing
 
 ### Testing
