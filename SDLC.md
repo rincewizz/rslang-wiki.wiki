@@ -38,4 +38,4 @@ Al commits should be prefixed with the issue number
 ### Testing
 After PR approval, code owner move ticket in testing and deploy develop branch to testing environment. Notify testers (optional). Testing your own tasks is forbidden.  
 
-After testing QA move ticket in DONE on success or in PROGRESS on fail with the relevant feedback (what went wrong) in card comments
+After testing QA move ticket in DONE on success or in PROGRESS on fail with the relevant feedback (what went wrong) in card comments. Breaking change can be rolled by tester request.
